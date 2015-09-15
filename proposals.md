@@ -1,9 +1,9 @@
 # Project Proposals
 
 In the following you find some proposals to start or develop your own project from 
- 
-## SmartLightning
 
+
+## SmartLightning
 Es geht um eine intelligente Ansteuerung von Lampen in einem Gebäude. Anhand von verschiedenen Sensordaten, so z.B. durch Lichtsensoren, Entfernungssensoren zur Personenerkennung und weiteren, soll der Bedarf der Beleuchtung in der Universität ermittelt werden und auf dieser Grundlage im Voraus signalisiert werden, welche Lampen zu welchem Zeitpunkt tatsächlich eingeschaltet werden. Die Sensor- und Aktorknoten müssen für den Austausch der Sensordaten und zur Schaltung von Lampen miteinander kommunizieren.
 Mit dieser Technologie kann der Komfort innerhalb des Gebäudes sowie der Gesamtstromverbrauch, durch eine nutzungsbedingte Schaltung, optimiert werden.
 
@@ -18,14 +18,14 @@ Es geht um eine "Ablenkungsmesseinrichtung" zur Untersuchung der Aufmerksamkeit 
 Mit dieser Technologie kann der Lernerfolg von Vorlesungen gesteigert werden.
 
 
-## SmartWellness
-- Unterschied zu SmartEnvironment?
-
-
 ## SmartPowerControl
 Es geht um eine intelligente Verbrauchskontrolle von elektrischen Geräten (intelligenter Stromzähler). Durch die Erfassung von Verbrauchsdaten, soll der Energiebedarf einer Örtlichkeit überwacht werden. Aktoren können intelligente Steckdosen ein- und ausschalten. Die Auswertung und Bedienung der Verbrauchskontrolle kann über das Web erfolgen. Wahlweise kann das System auf externe Einflüsse reagieren.
 Mit dieser Technologie kann der Energieverbrauch dem jeweiligen Bedarf angepasst und somit die Energieeffizienz gesteigert werden.
 
- 
+
 ## SmartPeopleCounting
 - Wie und was denn nun?
+
+
+## SmartWellness
+- Unterschied zu SmartEnvironment?
