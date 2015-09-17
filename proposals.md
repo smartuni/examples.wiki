@@ -3,17 +3,15 @@
 In the following you find some proposals to start or develop your own project from 
 
 ## SmartEnvironment
-Es geht um die Ermittlung und Verbesserung des Raumklimas in Vorlesungs- und Lernräumen. Anhand von verschiedenen Sensordaten, so z.B. Luftfeuchtigkeit, Temperatur, Sauerstoffgehalt, Lichtangebot und/oder Lichttemperatur, soll ein Maß für die Qualität des Raumklimas ermittelt werden. Anhand dessen können Maßnahmen zur Verbesserung eingeleitet werden. Die Sensor- und Aktorknoten müssen für den Austausch der Sensordaten und zur Schaltung von Lampen miteinander kommunizieren.
-Mit dieser Technologie kann das Wohlbefinden in Vorlesungs- und Lernräumen, durch die Verbesserung des Raumklimas, optimiert werden.
 
-Assess the indoor climate of a room by using a variety of sensors to detect:
+The goal of this project proposal is to assess the indoor climate of a room by using a variety of sensors to detect:
 - temperature
 - humidity
 - brightness
 - noise 
 - O2/CO2 concentration
 
-Upon that, a smart environment may control air condition and flow, lights and shades, etc. to ensure a stable (and comfortable) room climate and well being of people in it.
+Upon that, a smart environment may control air condition and flow, lights and shades, etc. to ensure a stable (and comfortable) room climate and well being of people in it. Sensors and actuators have to communicate by a energy efficient wireless technology to exchange data and control information.
 
 
 ## SmartLightning
