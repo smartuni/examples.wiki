@@ -19,7 +19,7 @@ Upon that, a smart environment may control air condition and flow, lights and sh
 ## SmartLightning
 Es geht um eine intelligente Ansteuerung von Lampen in einem Gebäude. Anhand von verschiedenen Sensordaten, so z.B. durch Lichtsensoren, Entfernungssensoren zur Personenerkennung und weiteren, soll der Bedarf der Beleuchtung in der Universität ermittelt werden und auf dieser Grundlage im Voraus signalisiert werden, welche Lampen zu welchem Zeitpunkt tatsächlich eingeschaltet werden. Die Sensor- und Aktorknoten müssen für den Austausch der Sensordaten und zur Schaltung von Lampen miteinander kommunizieren.
 
-This project aims to raise comfort and usability for people in a building but also lower the overall energy consumption of the building.
+This project aims to raise comfort and usability for people in a building but also lower the overall energy consumption of the building by an intelligent light control. The idea is to not simply detect the presence (or non presence) of people in a room or hall way using motion sensors, but (smartly) react in advance to turn lights on and off. For instance, if a person uses an elevator SmartLightning _knows_ where it is going and when it stops: lights will be on when the doors open. 
 
 
 ## SmartPowerControl
