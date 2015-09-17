@@ -23,7 +23,7 @@ This project aims to raise comfort and usability for people in a building but al
 
 ## SmartPowerControl
 
-The goal of this project is to monitor and optimize energy consumption of various devices. A smart power control will adapt energy consumption to match actual demand, thereby raising overall energy efficiency. This includes to collect consumption data of a building, but also control devices by turning them on and off (e.g. power sockets). The system may also react on external input from other sensors. Monitoring data, analysis, and user control should be accessible through a web interface.
+The goal of this project is to monitor and optimize energy consumption of various devices within a building. A SmartPowerControl will adapt energy consumption to match actual demand, thereby raising overall energy efficiency. This includes to collect consumption data of a building, but also control devices by turning them on and off (e.g. power sockets). The system may also react on external input from other sensors. Monitoring data, analysis, and user control should be accessible through a web interface.
 
 
 ## SmartLectureControl
@@ -31,11 +31,11 @@ Es geht um eine "Ablenkungsmesseinrichtung" zur Untersuchung der Aufmerksamkeit 
 Mit dieser Technologie kann der Lernerfolg von Vorlesungen gesteigert werden.
 
 
-
-
-
 ## SmartPeopleCounting
-- Wie und was denn nun?
+The main idea behind this project is to detect and count (or estimate) the number of people in a room. Therefore, it is necessary to analyze input from one or more sensors, for example:
+- motion sensors
+- microphones (noise)
+- WLAN or BT beacons
 
 
 ## SmartWellness
