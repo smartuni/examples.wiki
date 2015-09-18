@@ -1,7 +1,7 @@
 # Project Proposals
 In the following you find some proposals to start or develop your own project from.
 
-All project proposals will be implemented using the same [[Hardware]] platforms. The designated software will be based on the [RIOT-OS](http.//riot-os.org) and programmed in C. The projects are based on distributed system environment, thus sensors and actuators have to communicate by an energy efficient wireless technology to exchange data and control information. The afore mentioned hardware and software support radio communication via [IEEE 802.15.4](https://en.wikipedia.org/wiki/IEEE_802.15.4).
+All project proposals will be implemented using the same [[Hardware]] platforms. The designated software will be based on the [RIOT-OS](http.//riot-os.org) and programmed in C. In general, these all ideas will have a distributed system architecture - thus, sensors and actuators have to communicate by an energy efficient wireless technology to exchange data and control information. The afore mentioned hardware and software support radio communication via [IEEE 802.15.4](https://en.wikipedia.org/wiki/IEEE_802.15.4).
 
 ## SmartEnvironment
 The goal of this project proposal is to assess the indoor climate of a room by using a variety of sensors to detect:
