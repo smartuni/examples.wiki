@@ -9,7 +9,7 @@
 | 23.10.2015   |  43        |  5         |                        ||
 | 30.10.2015   |  44        |  6         |                        ||
 | 06.11.2015   |  45        |  7         | Milestone 2            | First mock-up demo, preparation for NdW |
-| 07.11.2015   |  45        |  7         | Nacht des Wissens (NdW)| presenting state of Milestone 2 |
+| 07.11.2015   |  45        |  7         | Night of Sciences (Nacht des Wissens)| presenting state of Milestone 2 |
 | 13.11.2015   |  46        |  8         |                        ||
 | 20.11.2015   |  47        |  9         |                        ||
 | 27.11.2015   |  48        | 10         |                        ||
