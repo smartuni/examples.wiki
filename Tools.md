@@ -24,7 +24,7 @@ This downloads _HID API_ from GitHub and runs configuration and build commands. 
 sudo make install
 ```
 
-Now you are ready to build OpenOCD, as follows:
+Now you are ready to build (and install) OpenOCD, as follows:
 ```
 git clone https://github.com/watr-li/OpenOCD.git openocd
 cd openocd
