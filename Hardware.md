@@ -112,8 +112,8 @@
 |13| USB Charger | 5V 1A |  | |
 
 ### Cabinet 4.81 A
-| Fach | Bezeichnung | Typ | Akt. Benutzer (Standort) | Bemerkungen |
-|------|-------------|-----|--------------------------|-------------|
+| Tray | Description | Type | User (Location) | Notes |
+|------|-------------|------|-----------------|-------|
 |14| STM32F4 Discovery Board | stm32f407 Board |  | |
 |14| STM32F4 Discovery Board | stm32f407 Board |  | |
 |14| STM32F4 Discovery Board | stm32f407 Board |  | |
@@ -139,8 +139,8 @@
 
 
 ### Sideboard 4.81 A
-| Fach | Bezeichnung | Typ | Akt. Benutzer (Standort) | Bemerkungen |
-|------|-------------|-----|--------------------------|-------------|
+| Tray | Description | Type | User (Location) | Notes |
+|------|-------------|------|-----------------|-------|
 | | Application Board für mbed | MSI-03165B |  | |
 | | Mini Development Kit BLE | TI CC2540 |  | |
 | | Mini Development Kit, USB-Stick mit Daten | TI CC2540 |  | |
