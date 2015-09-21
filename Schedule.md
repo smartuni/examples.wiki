@@ -20,6 +20,3 @@
 | 01.01.2016   |  53        |  -         | X-mas Holydays         ||
 | 08.01.2016   |   1        | 14         |                        ||
 | 15.01.2016   |   2        | 15         | Milestone 4            | Final presentation of project, demonstration, review of documentation |
-| 22.01.2016   |   3        | 16         |    -                   ||
-| 29.01.2016   |   4        | 17         |    -                   ||
-| 05.02.2016   |   5        | 18         |    -                   ||
