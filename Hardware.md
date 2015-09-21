@@ -11,9 +11,9 @@
 
 ## Complete hardware list:
 
-### Sortimentkasten 4.81 A
-| Fach | Bezeichnung | Typ | Akt. Benutzer (Standort) | Bemerkungen |
-|------|-------------|-----|--------------------------|-------------|
+### Toolbox 4.81 A
+| Tray | Description | Type | User (Location) | Notes |
+|------|-------------|------|-----------------|-------|
 |1| FTDI Converter | USB<->Serial converter | | Pins |
 |1| FTDI Converter | USB<->Serial converter | | Pins |
 |1| Current Monitor | INA220 TI | | Pins |
@@ -111,7 +111,7 @@
 |13| 3V Coin Cell Battery + holder | CR2032 |  | |
 |13| USB Charger | 5V 1A |  | |
 
-### Vitrinenschrank 4.81 A
+### Cabinet 4.81 A
 | Fach | Bezeichnung | Typ | Akt. Benutzer (Standort) | Bemerkungen |
 |------|-------------|-----|--------------------------|-------------|
 |14| STM32F4 Discovery Board | stm32f407 Board |  | |
@@ -138,7 +138,7 @@
 |17| Antrax SwitchBox Relais | Seriell-/Pin-schaltbare Steckdose |  | |
 
 
-### Schiebeschrank 4.81 A
+### Sideboard 4.81 A
 | Fach | Bezeichnung | Typ | Akt. Benutzer (Standort) | Bemerkungen |
 |------|-------------|-----|--------------------------|-------------|
 | | Application Board für mbed | MSI-03165B |  | |
