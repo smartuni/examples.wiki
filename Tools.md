@@ -15,7 +15,7 @@ The Open On-Chip-Debugger (OpenOCD) is used by the RIOT build system for flashin
 ```
 git clone http://github.com/signal11/hidapi.git
 cd hidapi
-./bootstrap.sh && ./configure
+./bootstrap && ./configure
 make
 ```
 
