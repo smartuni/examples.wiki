@@ -16,7 +16,6 @@
 | 04.12.2015   |  49        | 11         |                        ||
 | 11.12.2015   |  50        | 12         | Milestone 3            | Release Candidate 1 |
 | 18.12.2015   |  51        | 13         |                        ||
-| 25.12.2015   |  52        |  -         | X-mas Holydays         ||
-| 01.01.2016   |  53        |  -         | X-mas Holydays         ||
+| 25.12.2015   |  52+53     |            | X-mas Holydays         ||
 | 08.01.2016   |   1        | 14         |                        ||
 | 15.01.2016   |   2        | 15         | Milestone 4            | Final presentation of project, demonstration, review of documentation |
