@@ -14,9 +14,10 @@
 ### Toolbox 4.81 A
 | Tray | Description | Type | User (Location) | Notes |
 |------|-------------|------|-----------------|-------|
-|1| FTDI Converter | USB<->Serial converter | | Pins |
-|1| FTDI Converter | USB<->Serial converter | | Pins |
-|1| Current Monitor | INA220 TI | | Pins |
+|1| Jumper Kabel divers | | | |
+|2| FTDI Converter | USB<->Serial converter | | Pins |
+|2| FTDI Converter | USB<->Serial converter | | Pins |
+|2| Current Monitor | INA220 TI | | Pins |
 |2| XMC 2 Go | Infeneon Board | | |
 |3| PDC 8544 | Dot-Matrix Display | | Nokia 5510 Display |
 |3| PDC 8544 | Dot-Matrix Display | | Nokia 5510 Display |
@@ -29,12 +30,25 @@
 |4| IA-OEM-DAUB1-2400 | USB Dongle | | |
 |4| IA-OEM-DAUB1-2400 | USB Dongle | | |
 |5| Flachbandkabel 9-pol D-Sub | | | |
-|6| USB - mini USB Kabel | | | |
-|7| USB - micro USB Kabel | | | |
+|6| Piezo Speaker |  | | 0,5W 8 Ohm |
+|6| Piezo Speaker |  | | 0,5W 8 Ohm |
+|6| Piezo Speaker |  | | 0,5W 8 Ohm |
+|6| Piezo Speaker |  | | 0,5W 8 Ohm |
+|6| Piezo Speaker |  | | 0,5W 8 Ohm |
+|6| Grove LED Bar |  | |  |
+|6| Grove LED Bar |  | |  |
+|6| Grove LED Bar |  | |  |
+|6| LED Matrix red |  | | 8 x 8 |
+|6| LED Matrix red |  | | 8 x 8 |
+|6| LED Matrix red |  | | 8 x 8 |
+|6| LED shield |  | | 9 x 14 |
+|7| Breadboard |  | | 400 tie-point |
+|7| Breadboard |  | | 400 tie-point |
+|7| Breadboard |  | | 400 tie-point |
+|7| Breadboard |  | | 400 tie-point |
 |8| STM32F0 Discovery Boards | stm32 F0 Board | | |
 |8| Arduino-Due Boards | Sam3x Board | | |
 |8| Nordic nrf51 dongle | nrf51 Board | | |
-|8| Jumper Kabel divers | | | |
 |9| IoT-Lab M3 | stm32 F1 Board | | |
 |9| IoT-Lab M3 | stm32 F1 Board | | |
 |9| IoT-Lab M3 | stm32 F1 Board | | |
@@ -43,7 +57,7 @@
 |10| MSB A2 | LPC2387 Board | | |
 |10| MSB A2 | LPC2387 Board | | |
 |10| MSB A2 | LPC2387 Board | | |
-|10| MSB A2 | LPC2387 Board | Lucas hats | |
+|10| MSB A2 | LPC2387 Board | | |
 |10| Openlabs RP 802.15.4 Radio | AT86RF233 Transceiver |  | |
 |10| Openlabs RP 802.15.4 Radio | AT86RF233 Transceiver |  | |
 |10| Openlabs RP 802.15.4 Radio | AT86RF233 Transceiver |  | |
@@ -110,7 +124,6 @@
 |13| Intenso Powerbank | USB Powerbank 5V 1A |  | |
 |13| 3V Coin Cell Battery + holder | CR2032 |  | |
 |13| USB Charger | 5V 1A |  | |
-
 ### Cabinet 4.81 A
 | Tray | Description | Type | User (Location) | Notes |
 |------|-------------|------|-----------------|-------|
@@ -132,10 +145,10 @@
 |14| Phytec phyWAVE | KW22 Board |  | |
 |14| Phytec phyWAVE | KW22 Board |  | |
 |14| Phytec phyWAVE | KW22 Board |  | |
-|15| Phytec phyBOARD Wega | IoT enablement Kit |  | |
-|16| 433 MHz Funksteckdosen Set | KW22 Board |  | |
-|17| Antrax SwitchBox Relais | Seriell-/Pin-schaltbare Steckdose |  | |
-|17| Antrax SwitchBox Relais | Seriell-/Pin-schaltbare Steckdose |  | |
+|14| Phytec phyBOARD Wega | IoT enablement Kit |  | |
+|14| 433 MHz Funksteckdosen Set | KW22 Board |  | |
+|14| Antrax SwitchBox Relais | Seriell-/Pin-schaltbare Steckdose |  | |
+|14| Antrax SwitchBox Relais | Seriell-/Pin-schaltbare Steckdose |  | |
 
 
 ### Sideboard 4.81 A
