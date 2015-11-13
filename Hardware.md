@@ -53,10 +53,12 @@
 |9| MQ-7 | Carbon monoxide sensor | | |
 |9| MQ-135 | Air Quality Sensor Hazardous Gas Detection | | |
 |9| MQ-135 | Air Quality Sensor Hazardous Gas Detection | | |
+|9| MQs2 or MQ3 | Alcohol Ethanol Gas Sensor  | | |
+|9| MQs2 or MQ3 | Alcohol Ethanol Gas Sensor  | | |
 |9| IoT-Lab M3 | stm32 F1 Board | | |
 |9| IoT-Lab M3 | stm32 F1 Board | | |
 |9| IoT-Lab M3 | stm32 F1 Board | | |
-|9| IoT-Lab M3 | stm32 F1 Board | | |
+|9| IoT-Lab M3 | stm32 F1 Board | | | 
 |10| MSB A2 | LPC2387 Board | | |
 |10| MSB A2 | LPC2387 Board | | |
 |10| MSB A2 | LPC2387 Board | | |
