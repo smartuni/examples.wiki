@@ -49,6 +49,8 @@
 |8| STM32F0 Discovery Boards | stm32 F0 Board | | |
 |8| Arduino-Due Boards | Sam3x Board | | |
 |8| Nordic nrf51 dongle | nrf51 Board | | |
+|9| MQ-7 | Carbon monoxide sensor | | |
+|9| MQ-7 | Carbon monoxide sensor | | |
 |9| IoT-Lab M3 | stm32 F1 Board | | |
 |9| IoT-Lab M3 | stm32 F1 Board | | |
 |9| IoT-Lab M3 | stm32 F1 Board | | |
