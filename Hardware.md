@@ -55,6 +55,7 @@
 |9| MQ-135 | Air Quality Sensor Hazardous Gas Detection | | |
 |9| MQs2 or MQ3 | Alcohol Ethanol Gas Sensor  | | |
 |9| MQs2 or MQ3 | Alcohol Ethanol Gas Sensor  | | |
+|9| JoyStick |   | | |
 |9| IoT-Lab M3 | stm32 F1 Board | | |
 |9| IoT-Lab M3 | stm32 F1 Board | | |
 |9| IoT-Lab M3 | stm32 F1 Board | | |
