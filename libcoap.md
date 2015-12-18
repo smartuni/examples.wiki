@@ -1,6 +1,6 @@
 # CoAP with C using libcoap!
 
-libcoap is a [CoAP](http://coap.technology/) implementation in C. Some information can be found on the [homepage](libcoap.net), but the code is hosted on [github](https://github.com/obgm/libcoap).
+libcoap is a [CoAP](http://coap.technology/) implementation in C. Some information can be found on the [homepage](http://libcoap.net), but the code is hosted on [github](https://github.com/obgm/libcoap).
 
 There may be some dependencies you need to install using your preferred package manager, such as `sudo apt-get install autoconf automake libtool`. 
 
