@@ -17,3 +17,4 @@ The Internet is flooded with git tutorials, here are a few:
 * [git-scm.com](https://git-scm.com/doc) offers a general user manual
 * [githowto.com](http://githowto.com) provides a walk through for fundamentals
 * [git cheatsheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf) related to GitHub
+* [Learn Enough Git to Be Dangerous](http://www.learnenough.com/git-tutorial) is a hands on tutorial without too much theory
